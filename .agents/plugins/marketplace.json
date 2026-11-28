@@ -6,6 +6,7 @@
   "plugins": [
     {
       "name": "agent-browser-plugin",
+      "version": "2026.11.29-1",
       "source": {
         "source": "local",
         "path": "./"
