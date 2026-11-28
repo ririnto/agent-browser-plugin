@@ -5,8 +5,7 @@
       "command": "bun",
       "args": [
         "--env-file=",
-        "-e",
-        "const executable = Bun.which('agent-browser');\nconst child = Bun.spawn(\n  executable ? [executable, 'mcp'] : ['bun', 'x', 'agent-browser', 'mcp'],\n  { stdio: ['inherit', 'inherit', 'inherit'] },\n);\nprocess.exitCode = await child.exited;\nif (child.signalCode) {\n  process.kill(process.pid, child.signalCode);\n}"
+        "${CLAUDE_PLUGIN_ROOT}/mcp.ts"
       ],
       "env": {
         "NODE_USE_SYSTEM_CA": "1"
