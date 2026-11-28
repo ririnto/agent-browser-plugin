@@ -4,7 +4,9 @@ Automate a browser through the upstream [Agent Browser](https://github.com/verce
 
 ## Runtime
 
-Install Bun with `bun` on PATH and Node.js 22.19+ on 22.x or 24.6+ on 24.x, or a newer supported major. The plugin runs `agent-browser mcp` when it finds `agent-browser` on PATH. Otherwise, it runs `bun x agent-browser mcp`. Both paths use system certificates.
+Install Bun with `bun` on PATH and Node.js 22.19+ on 22.x or 24.6+ on 24.x, or a newer supported major. Claude Code and Cursor run `mcp.ts` with Bun. Codex uses the inline launcher in `mcp.codex.json`.
+
+All three run `agent-browser mcp` when `agent-browser` is on PATH. Otherwise, they run `bun x agent-browser mcp`. Both paths use system certificates.
 Follow the [upstream browser setup](https://github.com/vercel-labs/agent-browser#installation) before opening your first page.
 
 ## Install
